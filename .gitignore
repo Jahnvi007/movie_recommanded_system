@@ -1,0 +1,25 @@
+# --- Generated model artifacts ---
+model/
+*.pkl
+
+# --- Data (optional: keep repo small) ---
+# If you DO want to upload CSVs to GitHub, comment out the next line.
+data/
+
+# --- Python cache / compiled files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+
+# --- Streamlit secrets (never commit) ---
+.streamlit/
